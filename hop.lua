@@ -10,7 +10,7 @@ local SEA3_PLACE_ID = 7449423635
 -- Tự chạy lại script sau mỗi lần teleport (tùy executor có hỗ trợ)
 local q = queue_on_teleport or (syn and syn.queue_on_teleport)
 if q then
-    q([[ task.wait(5) loadstring(game:HttpGet("LINK_RAW_SCRIPT_CUA_BAN"))() ]])
+    q([[ task.wait(5) loadstring(game:HttpGet("https://raw.githubusercontent.com/ychiraco2802000-star/qqqqq/refs/heads/main/hop.lua"))() ]])
 end
 
 if PLACE_ID ~= SEA3_PLACE_ID then
