@@ -10,7 +10,7 @@
 ------------------------- CẤU HÌNH -------------------------
 local SCRIPT_URL = "https://raw.githubusercontent.com/ychiraco2802000-star/qqqqq/refs/heads/main/frozenhop.lua"
 local SAVE_FILE = "FrozenHop.json"
-local SEA3_PLACE_ID = 7449423635
+local NOT_SEA3 = { [2753915549] = true, [4442272183] = true } -- Sea 1 và Sea 2
 local EVENTS = {
 	{ name = "Frozen Island (Leviathan)", keyword = "frozen" },
 }
@@ -449,7 +449,7 @@ TeleportService.TeleportInitFailed:Connect(function()
 end)
 
 local function checkAndHop()
-	if game.PlaceId ~= SEA3_PLACE_ID then
+	if NOT_SEA3[game.PlaceId] then
 		setStatus("You are not in Sea 3. Go to Sea 3 first.", C.bad)
 		return
 	end
